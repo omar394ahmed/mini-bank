@@ -1,0 +1,9 @@
+[submodule "gateway-service"]
+	path = gateway-service
+	url = https://github.com/omar394ahmed/gateway-service.git
+[submodule "transfer-service"]
+	path = transfer-service
+	url = https://github.com/omar394ahmed/transfer-service.git
+[submodule "notification-service"]
+	path = notification-service
+	url = https://github.com/omar394ahmed/notification-service.git
